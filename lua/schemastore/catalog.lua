@@ -8997,7 +8997,7 @@ M.json = {
         latest = "https://raw.githubusercontent.com/nagyesta/yippee-ki-json/main/schema/yippee-ki-json_config_schema.json"
       }
     }, {
-      description = "The Compose specification establishes a standard for the definition of multi-container platform-agnostic applications",
+      description = "Compose configuration file for multi-container applications",
       fileMatch = { "**/docker-compose.yml", "**/docker-compose.yaml", "**/docker-compose.*.yml", "**/docker-compose.*.yaml", "**/compose.yml", "**/compose.yaml", "**/compose.*.yml", "**/compose.*.yaml" },
       name = "docker-compose.yml",
       url = "https://raw.githubusercontent.com/compose-spec/compose-go/master/schema/compose-spec.json"
