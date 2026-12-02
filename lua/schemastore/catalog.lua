@@ -6360,11 +6360,13 @@ M.json = {
       url = "https://www.schemastore.org/opensrm.json"
     }, {
       description = "OpenSkopos document: the decisions that a team makes before an AI agent builds the work",
-      fileMatch = { "*.skopos.json", "*.skopos.yaml" },
+      fileMatch = { "*.skopos.json", "*.skopos.yaml", "*.skopos.yml" },
       name = "OpenSkopos",
-      url = "https://openskopos.org/schema/artifact/0.1.json",
+      url = "https://openskopos.org/schema/artifact/latest.json",
       versions = {
-        ["0.1"] = "https://openskopos.org/schema/artifact/0.1.json"
+        ["0.1"] = "https://openskopos.org/schema/artifact/0.1.json",
+        ["0.2"] = "https://openskopos.org/schema/artifact/0.2.json",
+        ["0.3"] = "https://openskopos.org/schema/artifact/0.3.json"
       }
     }, {
       description = "Outblocks project configuration files",
