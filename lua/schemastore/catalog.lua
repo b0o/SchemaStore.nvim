@@ -7504,7 +7504,7 @@ M.json = {
       url = "https://www.schemastore.org/remarkrc.json"
     }, {
       description = "replit.com, a cloud IDE and code runner",
-      fileMatch = { "replit.toml" },
+      fileMatch = { ".replit", "replit.toml" },
       name = "Replit config",
       url = "https://www.schemastore.org/replit.json"
     }, {
