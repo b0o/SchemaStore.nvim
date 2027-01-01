@@ -3,7 +3,7 @@
 --  This file is an automatically generated version of the SchemaStore
 --  catalog, converted from JSON to Lua.
 --
---  SchemaStore.nvim is copyright 2021-2026 Maddison Cohodas and contributors
+--  SchemaStore.nvim is copyright 2021-2027 Maddison Cohodas and contributors
 --
 --  The SchemaStore project can be found at:
 --
@@ -11,7 +11,7 @@
 --
 --  The original SchemaStore catalog carries the following copyright:
 --
---  Copyright 2015-2026 Mads Kristensen and Contributors
+--  Copyright 2015-2027 Mads Kristensen and Contributors
 --
 --  Both projects are released under the following terms:
 --
